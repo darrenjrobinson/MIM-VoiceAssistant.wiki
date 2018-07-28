@@ -13,6 +13,18 @@ This Repo contains
 * Azure PowerShell Function
 * IoT Device Voice Assistant Python Script
 
+## Build Guidance
+This isn't a simple build. There are lots of elements to this solution. If you are to attempt this I recommend this approach;
+* Build your Microsoft Identity Manager implementation (if you don't already have one), and then install and configured the Lithnet REST API for MIM Service
+* Optional (recommended) is to then get  API Management configured
+* Get API Keys for Cognitive Services and test integration using PowerShell as per the guides linked below. 
+* Deploy an Azure Key Vault
+* Deploy an Azure Function App and the Azure Function from this Repo.
+* Test from the Azure Function to MIM via API Mgmt
+* Build the IoT Voice Assistant (Seeed Respeaker)
+* Create the IoT Hub and register the IoT Device
+* Create a Power BI Workspace and configure Stream Analytics
+
 ### Prerequisites
 The backend of the Voice Assistant for Microsoft Identity Manager is understandably Microsoft Identity Manager. You will need an implementation of Microsoft Identity Manager. The steps required to do that are detailed here https://docs.microsoft.com/en-us/microsoft-identity-manager/microsoft-identity-manager-deploy 
 With MIM Deployed you will need to configure an Active Directory Management Agent and a MIM Management Agent as detailed here https://docs.microsoft.com/en-us/microsoft-identity-manager/install-mim-sync-ad-service 
@@ -20,6 +32,8 @@ Finally create users in your Active Directory Domain and sync them with the MIM 
 With MIM operational you will then need to install and configured the Lithnet Rest API for MIM. That is detailed in the posts below.
 * Getting started with the Lithnet REST API for the Microsoft Identity Manager Service https://blog.darrenjrobinson.com/getting-started-with-the-lithnet-rest-api-for-the-microsoft-identity-manager-service/ 
 * Implementing Azure API Management with the Lithnet Microsoft Identity Manager Rest API https://blog.darrenjrobinson.com/implementing-azure-api-management-with-the-lithnet-microsoft-identity-manager-rest-api/ 
+
+I've used the Seeed Respeaker Core for my Voice Assistant. The ReSpeaker 2-Mics Pi HAT (for Raspberry Pi) should work too. 
 
 ### Deploy Azure Function App using the Deployment Script
 Create an Azure PowerShell Function (using the sample script). You will need to update the script for your Key Vault that holds the LUIS API creds (and enable the Function App for the Key Vault), Azure API Management for MIM. 
