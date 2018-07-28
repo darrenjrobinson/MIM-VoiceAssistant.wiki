@@ -1,13 +1,14 @@
 # Voice Assistant for Microsoft Identity Manager Overview
 
-## Voice Assistant for Microsoft Identity Manager Demo
-* https://youtu.be/SKzqzNE_bPo 
+## Demo
+[Demo Video](https://youtu.be/SKzqzNE_bPo) 
 
-## Voice Assistant for Microsoft Identity Manager Overview – Part 1 (Intro, Cognitive Services)
-* https://blog.darrenjrobinson.com/using-your-voice-to-search-microsoft-identity-manager-part-1/ 
-## Voice Assistant for Microsoft Identity Manager Overview – Part 2 (IoT Hub, Stream Analytics, Event Hub, Table Storage, Power BI
-* https://blog.darrenjrobinson.com/using-your-voice-to-search-microsoft-identity-manager-part-2/ 
-## The GitHub Repo contains https://github.com/darrenjrobinson/MIM-VoiceAssistant  
+## Voice Assistant for Microsoft Identity Manager Build Overviews
+* Part 1 (Intro, Cognitive Services) https://blog.darrenjrobinson.com/using-your-voice-to-search-microsoft-identity-manager-part-1/ 
+* Part 2 (IoT Hub, Stream Analytics, Event Hub, Table Storage, Power BI https://blog.darrenjrobinson.com/using-your-voice-to-search-microsoft-identity-manager-part-2/ 
+
+## The GitHub Repo Contents
+This Repo contains 
 * Deployment Scripts for the Azure Function App, Cognitive Services (LUIS), IoT Hub and Event Hub. 
 * Azure PowerShell Function
 * IoT Device Voice Assistant Python Script
